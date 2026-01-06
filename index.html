@@ -2,32 +2,34 @@
 <html lang="uk">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Сучасна пекарня</title>
+    <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
     <header>
       <nav>
-        <a href="maintenance.html" target="_blank">
+        <a href="./index.html">
           <img src="./images/logo.svg" alt="Логотип сучасної пекарні" />
         </a>
         <ul>
-          <li><a href="maintenance.html" target="_blank">Франшиза</a></li>
-          <li><a href="maintenance.html" target="_blank">Наші традиції</a></li>
-          <li><a href="maintenance.html" target="_blank">Формати</a></li>
-          <li><a href="maintenance.html" target="_blank">Контакти</a></li>
+          <li><a href="#traditions-section">Наші традиції</a></li>
+          <li><a href="#chefs-section">Шеф-кухарі</a></li>
+          <li><a href="#formats-section">Формати</a></li>
+          <li><a href="#contact-section">Контакти</a></li>
         </ul>
       </nav>
-      <a href="maintenance.html"
-        ><button type="button">Замовити дзвінок</button></a
-      >
+      <!-- <a href="maintenance.html" class="button-style">Замовити дзвінок</a> -->
+      <form action="maintenance.html" method="get">
+        <button type="submit" class="button">Замовити дзвінок</button>
+      </form>
     </header>
     <main>
       <section>
-        <h1>Сучасна пекарня</h1>
+        <h1 style="color: burlywood">Сучасна пекарня</h1>
       </section>
-      <section>
+      <section id="traditions-section">
         <ul>
           <li>Великий попит на ринку</li>
           <li>Доступні за бюджетом формати</li>
@@ -48,7 +50,7 @@
           alt="Чоловік пекар дивиться на батони із посмішкою"
         />
       </section>
-      <section>
+      <section id="chefs-section">
         <h2>Нові найкращі шеф-кухарі</h2>
         <ul>
           <li>
@@ -80,7 +82,7 @@
           </li>
         </ul>
       </section>
-      <section>
+      <section id="formats-section">
         <h2>Формати</h2>
         <ul>
           <li>
@@ -100,9 +102,17 @@
           </li>
         </ul>
       </section>
-      <section>
+      <section id="contact-section">
         <h2>Приєднуйся до мережі пекарень</h2>
         <!-- Форма збору контактів лідів -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.1636289098733!2d30.4912733!3d50.4566776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce637c006b2d%3A0xaf86385f19996ff0!2z0YPQuy4g0KHQtdGH0LXQstGL0YUg0KHRgtGA0LXQu9GM0YbQvtCyLCA1NCwg0JrQuNC10LIsINCj0LrRgNCw0LjQvdCwLCAwMjAwMA!5e0!3m2!1sru!2sde!4v1765383565258!5m2!1sru!2sde"
+          width="603"
+          height="595"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
         <!-- Мапа -->
         <!-- Кнопка -->
       </section>
@@ -113,8 +123,8 @@
           <img src="./images/logo.svg" alt="логотип сучасної пекарні" />
         </a>
         <ul>
-          <li><a href="maintenance.html" target="_blank">Франшиза</a></li>
           <li><a href="maintenance.html" target="_blank">Наші традиції</a></li>
+          <li><a href="maintenance.html" target="_blank">Шеф-кухарі</a></li>
           <li><a href="maintenance.html" target="_blank">Формати</a></li>
           <li><a href="maintenance.html" target="_blank">Контакти</a></li>
         </ul>
@@ -143,9 +153,9 @@
             <!-- instagram icon -->
           </li>
         </ul>
-        <a href="maintenance.html" target="_blank">Політика конфіденційності</a>
-        <p>© 2025 Дані захищені</p>
       </address>
+      <a href="maintenance.html" target="_blank">Політика конфіденційності</a>
+      <p>&copy; 2025 Дані захищені</p>
     </footer>
   </body>
 </html>
